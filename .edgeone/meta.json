@@ -1,0 +1,29 @@
+{
+  "conf": {
+    "headers": [],
+    "redirects": [],
+    "rewrites": [],
+    "caches": [],
+    "has404": true,
+    "ssr404": true
+  },
+  "has404": true,
+  "frameworkRoutes": [
+    {
+      "regexPath": "/",
+      "isStatic": true
+    },
+    {
+      "regexPath": "/_next/static/chunks/(09bbd1d806dc4ece\\.js|1719def51e924302\\.js|5ffb07e0dbdeeb12\\.js|a6dad97d9634a72d\\.js|a6dad97d9634a72d\\.js\\.map|a824407a06f5f19c\\.js|aa669f78b725976d\\.js|e94ca499cfd58503\\.js|turbopack-cc2cf58c2beb846e\\.js)",
+      "isStatic": true
+    },
+    {
+      "regexPath": "/_next/static/hTGuCyMl5Oo0hfhrFteWu/(_buildManifest\\.js|_clientMiddlewareManifest\\.json|_ssgManifest\\.js)",
+      "isStatic": true
+    },
+    {
+      "regexPath": "/(404|500|_global-error|_global-error\\.meta|_not-found|_not-found\\.meta|index\\.meta)",
+      "isStatic": true
+    }
+  ]
+}
