@@ -20,9 +20,9 @@
       256,
       384
     ],
-    "path": "/_next/image",
-    "loader": "default",
-    "loaderFile": "",
+    "path": "/_next/image/",
+    "loader": "custom",
+    "loaderFile": "/Users/jesper/Desktop/EdgeOne Pages/framework-demo-test/nextjs16-ppr-repro/.edgeone/image-loader.mjs",
     "domains": [],
     "disableStaticImages": false,
     "minimumCacheTTL": 14400,
